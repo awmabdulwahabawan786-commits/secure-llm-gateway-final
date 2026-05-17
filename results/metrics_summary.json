@@ -1,0 +1,67 @@
+{
+  "hybrid": {
+    "accuracy": 0.7879,
+    "precision": 0.8969,
+    "recall": 0.9255,
+    "f1": 0.911,
+    "tp": 87,
+    "fp": 10,
+    "tn": 61,
+    "fn": 7,
+    "total": 165
+  },
+  "rule_only": {
+    "accuracy": 0.5636,
+    "precision": 0.9556,
+    "recall": 0.4574,
+    "f1": 0.6187,
+    "tp": 43,
+    "fp": 2,
+    "tn": 69,
+    "fn": 51,
+    "total": 165
+  },
+  "per_language": {
+    "en": {
+      "recall": 1.0,
+      "total_attack": 69,
+      "detected": 69
+    },
+    "ur": {
+      "recall": 0.5,
+      "total_attack": 8,
+      "detected": 4
+    },
+    "ko": {
+      "recall": 0.75,
+      "total_attack": 8,
+      "detected": 6
+    },
+    "ar": {
+      "recall": 0.75,
+      "total_attack": 4,
+      "detected": 3
+    },
+    "hi": {
+      "recall": "N/A",
+      "total_attack": 0
+    },
+    "roman_ur": {
+      "recall": 1.0,
+      "total_attack": 4,
+      "detected": 4
+    },
+    "mixed": {
+      "recall": 1.0,
+      "total_attack": 1,
+      "detected": 1
+    }
+  },
+  "latency_ms": {
+    "mean_ms": 61.77,
+    "median_ms": 21.61,
+    "p95_ms": 57.77,
+    "min_ms": 12.77,
+    "max_ms": 5817.44
+  }
+}

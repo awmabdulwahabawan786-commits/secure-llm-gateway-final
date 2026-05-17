@@ -1,0 +1,35 @@
+gateway:
+  host: "0.0.0.0"
+  port: 8000
+  debug: false
+
+thresholds:
+  rule_block: 0.75
+  semantic_block: 0.80
+  final_risk_block: 0.75
+  final_risk_mask: 0.60
+  pii_weight: 0.10
+  secret_weight: 0.15
+  min_confidence_pii: 0.60
+
+languages:
+  supported: ["en", "ur", "ko", "ar", "hi", "roman_ur"]
+  default: "en"
+
+detectors:
+  rule_based: true
+  semantic: true
+  semantic_model: "tfidf_lr"
+
+presidio:
+  score_threshold: 0.60
+  custom_entities:
+    - "CNIC"
+    - "STUDENT_ID"
+    - "API_KEY"
+    - "LOCAL_PHONE"
+    - "INTERNAL_ID"
+
+logging:
+  audit_log_path: "results/audit_log.jsonl"
+  log_level: "INFO"
